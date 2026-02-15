@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html data-bs-theme="dark" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="taxt-center">
+        <div class="row border">
+            <div class="col-3 border ">
+                <div class="d-flex align-items-center justify-content-between px-3">
+                    <a href="/">
+                        <img src="./images/logo1.svg" alt="logo">
+                    </a>
+                    <div class="dropdown">
+                        <button class="btn  dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <i class="bi bi-arrows-expand-vertical"></i>
+
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="position-relative mt-2 px-3">
+                    <input type="email" class="search-input form-control " id="exampleFormControlInput1"
+                        placeholder="Search for...">
+                    <i class="search-icon bi bi-search "></i>
+                </div>
+
+                <div class="accordion mt-2 px-3" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button " type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Dashboard
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <ul class="list-group list-group-flush gap-2">
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">All pages</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Reports</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Products</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseOne">
+                                Features
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <ul class="list-group list-group-flush gap-2">
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">All pages</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Reports</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Products</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapsethree" aria-expanded="true" aria-controls="collapseOne">
+                                Users
+                            </button>
+                        </h2>
+                        <div id="collapsethree" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <ul class="list-group list-group-flush gap-2">
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">All pages</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Reports</a>
+                                    </li>
+                                    <li class="list-group-item border rounded-2 ">
+                                        <div class="active-line"></div>
+                                        <a class="text-decoration-none" href="">Products</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+            <div class="col-9 border">
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+
+    <script>
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+
+    <script src="./scrit.js"></script>
+
+
+</body>
+
+</html>

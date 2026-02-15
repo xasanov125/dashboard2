@@ -1,0 +1,44 @@
+body{
+    background-color: #081028;
+}
+.dropdown-toggle::after {
+display: none;
+}
+.search-icon{
+    position: absolute;
+    top: 10px;
+    left: 28px;
+}
+.search-input{
+    height: 42px;
+    padding-left: 40px;
+}
+
+.active-line{
+    display: none;
+    left: 0;
+    top: 0;
+    position: absolute;
+    background-color: #CB3CFF;
+    width: 3px;
+    height: 40px;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+.list-group-item:hover > .active-line{
+    display: block;
+}
+.list-group-item{
+        background-color: #081028;
+
+}
+.accordion-button{
+    background-color: #081028;
+}
+.collapse{
+     background-color: #081028;
+}
+.btn-lg{
+         background-color: #081028;
+
+}
